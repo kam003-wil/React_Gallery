@@ -1,0 +1,15 @@
+.App {
+  text-align: center;
+  background-color:bisque;
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box; /* Fixes a padding/scroll bar issue */
+}
+
+.imageContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;        
+  flex-wrap: wrap; 
+}
